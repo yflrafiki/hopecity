@@ -1,9 +1,11 @@
 import { NavLink } from 'react-router-dom'
+import { Zap, HardHat, Truck } from 'lucide-react'
+import type { LucideIcon } from 'lucide-react'
 
-const highlights = [
-  { icon: '⚡', title: 'Electrical Engineering', desc: 'External installations and full electrical supply & distribution systems.' },
-  { icon: '🏗️', title: 'Civil Engineering', desc: 'Comprehensive building construction and structural works.' },
-  { icon: '🚛', title: 'General Trading', desc: 'Mineral water production, appliance sales, and transportation services.' },
+const highlights: { icon: LucideIcon; title: string; desc: string }[] = [
+  { icon: Zap, title: 'Electrical Engineering', desc: 'External installations and full electrical supply & distribution systems.' },
+  { icon: HardHat, title: 'Civil Engineering', desc: 'Comprehensive building construction and structural works.' },
+  { icon: Truck, title: 'General Trading', desc: 'Mineral water production, appliance sales, and transportation services.' },
 ]
 
 const stats = [
@@ -80,7 +82,7 @@ export default function Home() {
               }}
                 onMouseEnter={e => { (e.currentTarget as HTMLDivElement).style.transform = 'translateY(-6px)'; (e.currentTarget as HTMLDivElement).style.boxShadow = '0 12px 32px rgba(10,22,40,0.12)' }}
                 onMouseLeave={e => { (e.currentTarget as HTMLDivElement).style.transform = 'none'; (e.currentTarget as HTMLDivElement).style.boxShadow = '0 4px 20px rgba(10,22,40,0.06)' }}>
-                <div style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>{h.icon}</div>
+                <div style={{ marginBottom: '1rem', color: 'var(--gold)' }}><h.icon size={40} strokeWidth={1.5} /></div>
                 <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.3rem', marginBottom: '0.75rem', color: 'var(--navy)' }}>{h.title}</h3>
                 <p style={{ color: 'var(--gray)', fontSize: '0.95rem', lineHeight: 1.7 }}>{h.desc}</p>
               </div>

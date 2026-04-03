@@ -1,10 +1,12 @@
 import { useState } from 'react'
+import { MapPin, Phone, Mail, Clock } from 'lucide-react'
+import type { LucideIcon } from 'lucide-react'
 
-const info = [
-  { icon: '📍', label: 'Location', value: 'Ashiyie Dodowa Road, Greater Accre Region, Ghana' },
-  { icon: '📞', label: 'Phone', value: '+233 XX XXX XXXX' },
-  { icon: '✉️', label: 'Email', value: 'info@hopecityplus.com' },
-  { icon: '🕐', label: 'Working Hours', value: 'Mon – Fri: 8am – 5pm' },
+const info: { icon: LucideIcon; label: string; value: string }[] = [
+  { icon: MapPin, label: 'Location', value: 'Ashiyie Dodowa Road, Greater Accre Region, Ghana' },
+  { icon: Phone, label: 'Phone', value: '+233 XX XXX XXXX' },
+  { icon: Mail, label: 'Email', value: 'info@hopecityplus.com' },
+  { icon: Clock, label: 'Working Hours', value: 'Mon – Fri: 8am – 5pm' },
 ]
 
 export default function Contact() {
@@ -51,7 +53,7 @@ export default function Contact() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1.2rem' }}>
                 {info.map(i => (
                   <div key={i.label} style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
-                    <div style={{ width: 44, height: 44, minWidth: 44, background: 'rgba(201,151,58,0.12)', borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.2rem' }}>{i.icon}</div>
+                    <div style={{ width: 44, height: 44, minWidth: 44, background: 'rgba(201,151,58,0.12)', borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--gold)' }}><i.icon size={20} strokeWidth={1.75} /></div>
                     <div>
                       <div style={{ fontSize: '0.75rem', color: 'var(--gold)', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase' }}>{i.label}</div>
                       <div style={{ color: 'var(--navy)', fontWeight: 500 }}>{i.value}</div>

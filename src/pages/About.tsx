@@ -1,8 +1,11 @@
-const values = [
-  { icon: '🎯', title: 'Precision', desc: 'Every project is executed with technical accuracy and professional discipline.' },
-  { icon: '🤝', title: 'Integrity', desc: 'Transparent dealings and honest communication with every client.' },
-  { icon: '💡', title: 'Innovation', desc: 'Modern approaches and solutions that stand the test of time.' },
-  { icon: '🏆', title: 'Excellence', desc: 'We hold ourselves to the highest standards in everything we deliver.' },
+import { Target, Handshake, Lightbulb, Trophy } from 'lucide-react'
+import type { LucideIcon } from 'lucide-react'
+
+const values: { icon: LucideIcon; title: string; desc: string }[] = [
+  { icon: Target, title: 'Precision', desc: 'Every project is executed with technical accuracy and professional discipline.' },
+  { icon: Handshake, title: 'Integrity', desc: 'Transparent dealings and honest communication with every client.' },
+  { icon: Lightbulb, title: 'Innovation', desc: 'Modern approaches and solutions that stand the test of time.' },
+  { icon: Trophy, title: 'Excellence', desc: 'We hold ourselves to the highest standards in everything we deliver.' },
 ]
 
 export default function About() {
@@ -59,7 +62,7 @@ export default function About() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '2rem' }}>
             {values.map(v => (
               <div key={v.title} style={{ textAlign: 'center', padding: '2rem 1.5rem', background: 'var(--white)', borderRadius: 12, boxShadow: '0 4px 20px rgba(10,22,40,0.05)' }}>
-                <div style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>{v.icon}</div>
+                <div style={{ fontSize: '2.5rem', marginBottom: '1rem', color: 'var(--gold)', display: 'flex', justifyContent: 'center' }}><v.icon size={40} strokeWidth={1.5} /></div>
                 <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.2rem', marginBottom: '0.6rem' }}>{v.title}</h3>
                 <p style={{ color: 'var(--gray)', fontSize: '0.9rem', lineHeight: 1.7 }}>{v.desc}</p>
               </div>
