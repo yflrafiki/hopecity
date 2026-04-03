@@ -72,7 +72,7 @@ export default function Home() {
         <div className="container">
           <h2 className="section-title">What We Do</h2>
           <div className="gold-line" />
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '2rem', marginTop: '1rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '2rem', marginTop: '1rem', marginBottom: '2.5rem' }}>
             {highlights.map(h => (
               <div key={h.title} style={{
                 background: 'var(--white)', borderRadius: 12, padding: '2rem',
@@ -87,6 +87,9 @@ export default function Home() {
                 <p style={{ color: 'var(--gray)', fontSize: '0.95rem', lineHeight: 1.7 }}>{h.desc}</p>
               </div>
             ))}
+          </div>
+          <div style={{ textAlign: 'center' }}>
+            <NavLink to="/services" className="btn btn-primary">View More Services</NavLink>
           </div>
         </div>
       </section>
