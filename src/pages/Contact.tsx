@@ -1,11 +1,12 @@
 import { useState } from 'react'
-import { MapPin, Phone, Mail, Clock } from 'lucide-react'
+import { MapPin, Phone, Mail, Clock, MessageCircle, CheckCircle } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 
 const info: { icon: LucideIcon; label: string; value: string }[] = [
   { icon: MapPin, label: 'Location', value: 'Ashiyie Dodowa Road, Greater Accre Region, Ghana' },
-  { icon: Phone, label: 'Phone', value: '+233 XX XXX XXXX' },
-  { icon: Mail, label: 'Email', value: 'info@hopecityplus.com' },
+  { icon: Phone, label: 'Phone', value: '0548550876' },
+  { icon: MessageCircle, label: 'WhatsApp', value: '0555293245' },
+  { icon: Mail, label: 'Email', value: 'hopecity574@gmail.com' },
   { icon: Clock, label: 'Working Hours', value: 'Mon – Fri: 8am – 5pm' },
 ]
 
@@ -67,7 +68,7 @@ export default function Contact() {
             <div style={{ background: 'var(--white)', borderRadius: 16, padding: '2.5rem', boxShadow: '0 8px 40px rgba(10,22,40,0.08)' }}>
               {sent ? (
                 <div style={{ textAlign: 'center', padding: '2rem 0' }}>
-                  <div style={{ fontSize: '3rem', marginBottom: '1rem' }}>✅</div>
+                  <div style={{ marginBottom: '1rem', color: 'var(--gold)', display: 'flex', justifyContent: 'center' }}><CheckCircle size={52} strokeWidth={1.5} /></div>
                   <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', marginBottom: '0.75rem' }}>Message Sent!</h3>
                   <p style={{ color: 'var(--gray)' }}>We'll get back to you within 24 hours.</p>
                   <button className="btn btn-primary" style={{ marginTop: '1.5rem' }} onClick={() => setSent(false)}>Send Another</button>

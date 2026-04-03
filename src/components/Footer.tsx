@@ -1,4 +1,11 @@
 import { NavLink } from 'react-router-dom'
+import { MapPin, Phone, Mail } from 'lucide-react'
+
+const contactItems = [
+  { icon: MapPin, text: 'Ashiyie Dodowa Road, Greater Accra Region, Ghana' },
+  { icon: Phone, text: '0548550876' },
+  { icon: Mail, text: 'hopecity574@gmail.com' },
+]
 
 export default function Footer() {
   return (
@@ -37,13 +44,10 @@ export default function Footer() {
 
           <div>
             <h4 style={{ color: 'var(--gold)', fontSize: '0.75rem', letterSpacing: '0.2em', textTransform: 'uppercase', marginBottom: '1.2rem' }}>Contact</h4>
-            {[
-              ['📍', 'Kumasi, Ghana'],
-              ['📞', '+233 XX XXX XXXX'],
-              ['✉️', 'info@hopecityplus.com'],
-            ].map(([icon, text]) => (
-              <div key={text} style={{ display: 'flex', gap: '0.6rem', marginBottom: '0.75rem', color: 'rgba(245,240,232,0.7)', fontSize: '0.9rem' }}>
-                <span>{icon}</span><span>{text}</span>
+            {contactItems.map(({ icon: Icon, text }) => (
+              <div key={text} style={{ display: 'flex', gap: '0.6rem', marginBottom: '0.75rem', color: 'rgba(245,240,232,0.7)', fontSize: '0.9rem', alignItems: 'flex-start' }}>
+                <Icon size={16} strokeWidth={1.75} style={{ color: 'var(--gold)', marginTop: 2, flexShrink: 0 }} />
+                <span>{text}</span>
               </div>
             ))}
           </div>
