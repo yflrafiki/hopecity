@@ -1,9 +1,10 @@
 import { NavLink } from 'react-router-dom'
-import { MapPin, Phone, Mail } from 'lucide-react'
+import { MapPin, Phone, Mail, MessageCircle } from 'lucide-react'
 
 const contactItems = [
   { icon: MapPin, text: 'Ashiyie Dodowa Road, Greater Accra Region, Ghana' },
   { icon: Phone, text: '0548550876' },
+  { icon: MessageCircle, text: '0555293245' },
   { icon: Mail, text: 'hopecity574@gmail.com' },
 ]
 
