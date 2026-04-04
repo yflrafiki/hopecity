@@ -31,7 +31,7 @@ export default function About() {
                 Hope City Plus was founded with a vision to bridge the infrastructure gap across Ghana by offering comprehensive services that span from electrical engineering to civil construction, and from trading to transportation.
               </p>
               <p style={{ color: 'var(--gray)', lineHeight: 1.9, marginBottom: '1.2rem' }}>
-                Based in Kumasi — the heart of the Ashanti Region — we understand the unique challenges and opportunities that come with developing communities in Ghana. Our multidisciplinary approach allows us to be a one-stop partner for individuals, businesses, and institutions alike.
+                Based in Accra — the heart of the Greater Accra Region, we understand the unique challenges and opportunities that come with developing communities in Ghana. Our multidisciplinary approach allows us to be a one-stop partner for individuals, businesses, and institutions alike.
               </p>
               <p style={{ color: 'var(--gray)', lineHeight: 1.9 }}>
                 Over the years, we have grown into a trusted name, delivering projects that make real differences in people's lives — from powering homes with reliable electricity to building structures that last generations.
