@@ -57,11 +57,6 @@ const services: { icon: LucideIcon; title: string; subtitle: string; desc: strin
 export default function Services() {
   return <UnderMaintenance />
 }
-
-function _ServicesPage() {
-  return (
-    <>
-      {/* Header */}
       <section style={{ background: 'var(--navy)', padding: '9rem 0 4rem', position: 'relative', overflow: 'hidden' }}>
         <div style={{ position: 'absolute', top: 0, right: 0, width: '40%', height: '100%', background: 'linear-gradient(135deg, rgba(201,151,58,0.1), transparent)', pointerEvents: 'none' }} />
         <div className="container" style={{ position: 'relative' }}>

@@ -19,11 +19,6 @@ const stats = [
 export default function Home() {
   return <UnderMaintenance />
 }
-
-function _HomePage() {
-  return (
-    <>
-      {/* Hero */}
       <section style={{
         minHeight: '100vh', background: 'var(--navy)',
         display: 'flex', alignItems: 'center',

@@ -12,11 +12,6 @@ const values: { icon: LucideIcon; title: string; desc: string }[] = [
 export default function About() {
   return <UnderMaintenance />
 }
-
-function _AboutPage() {
-  return (
-    <>
-      {/* Page Header */}
       <section style={{ background: 'var(--navy)', padding: '9rem 0 4rem', position: 'relative', overflow: 'hidden' }}>
         <div style={{ position: 'absolute', top: 0, right: 0, width: '40%', height: '100%', background: 'linear-gradient(135deg, rgba(201,151,58,0.1), transparent)', pointerEvents: 'none' }} />
         <div className="container" style={{ position: 'relative' }}>
