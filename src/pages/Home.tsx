@@ -1,6 +1,7 @@
 import { NavLink } from 'react-router-dom'
 import { Zap, HardHat, Truck } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
+import UnderMaintenance from '../components/UnderMaintenance'
 
 const highlights: { icon: LucideIcon; title: string; desc: string }[] = [
   { icon: Zap, title: 'Electrical Engineering', desc: 'External installations and full electrical supply & distribution systems.' },
@@ -16,6 +17,10 @@ const stats = [
 ]
 
 export default function Home() {
+  return <UnderMaintenance />
+}
+
+function _HomePage() {
   return (
     <>
       {/* Hero */}
@@ -24,7 +29,6 @@ export default function Home() {
         display: 'flex', alignItems: 'center',
         position: 'relative', overflow: 'hidden',
       }}>
-        {/* Decorative shapes */}
         <div style={{ position: 'absolute', top: -80, right: -80, width: 500, height: 500, borderRadius: '50%', background: 'rgba(201,151,58,0.07)', pointerEvents: 'none' }} />
         <div style={{ position: 'absolute', bottom: -120, left: -120, width: 600, height: 600, borderRadius: '50%', background: 'rgba(201,151,58,0.04)', pointerEvents: 'none' }} />
         <div style={{ position: 'absolute', top: 0, right: 0, width: '45%', height: '100%', background: 'linear-gradient(135deg, rgba(201,151,58,0.12), transparent)', pointerEvents: 'none' }} />

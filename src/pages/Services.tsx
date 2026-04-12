@@ -1,5 +1,6 @@
 import { Zap, Plug, HardHat, Building2, ShoppingCart, Droplets, Truck, Check } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
+import UnderMaintenance from '../components/UnderMaintenance'
 
 const services: { icon: LucideIcon; title: string; subtitle: string; desc: string; items: string[] }[] = [
   {
@@ -48,12 +49,16 @@ const services: { icon: LucideIcon; title: string; subtitle: string; desc: strin
     icon: Truck,
     title: 'Transportation Services',
     subtitle: 'Logistics & Haulage Solutions',
-    desc: 'Our transportation arm provides reliable haulage, logistics, and cargo movement services. Whether it\'s transporting construction materials to site, goods for trading operations, or water products for distribution, our fleet keeps your operations moving.',
+    desc: "Our transportation arm provides reliable haulage, logistics, and cargo movement services. Whether it's transporting construction materials to site, goods for trading operations, or water products for distribution, our fleet keeps your operations moving.",
     items: ['Cargo haulage & logistics', 'Construction material transport', 'Goods & equipment delivery', 'Fleet hire & management', 'Long & short distance haulage'],
   },
 ]
 
 export default function Services() {
+  return <UnderMaintenance />
+}
+
+function _ServicesPage() {
   return (
     <>
       {/* Header */}

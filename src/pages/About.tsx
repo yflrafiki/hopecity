@@ -1,5 +1,6 @@
 import { Target, Handshake, Lightbulb, Trophy } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
+import UnderMaintenance from '../components/UnderMaintenance'
 
 const values: { icon: LucideIcon; title: string; desc: string }[] = [
   { icon: Target, title: 'Precision', desc: 'Every project is executed with technical accuracy and professional discipline.' },
@@ -9,6 +10,10 @@ const values: { icon: LucideIcon; title: string; desc: string }[] = [
 ]
 
 export default function About() {
+  return <UnderMaintenance />
+}
+
+function _AboutPage() {
   return (
     <>
       {/* Page Header */}

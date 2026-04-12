@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { MapPin, Phone, Mail, Clock, MessageCircle, CheckCircle } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
+import UnderMaintenance from '../components/UnderMaintenance'
 
 const info: { icon: LucideIcon; label: string; value: string }[] = [
   { icon: MapPin, label: 'Location', value: 'Ashiyie Dodowa Road, Greater Accre Region, Ghana' },
@@ -11,6 +12,10 @@ const info: { icon: LucideIcon; label: string; value: string }[] = [
 ]
 
 export default function Contact() {
+  return <UnderMaintenance />
+}
+
+function _ContactPage() {
   const [form, setForm] = useState({ name: '', email: '', phone: '', service: '', message: '' })
   const [sent, setSent] = useState(false)
 
